@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para la mejor mamá del mundo ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slideshow" id="slideshow">
+        <div class="info-panel">
+            <div class="info-title" id="info-title">¡Feliz día, mamá!</div>
+            <div class="info-text" id="info-text">Un regalo con mucho amor para ti.</div>
+        </div>
+        <div class="carousel-container">
+            <div class="carousel" id="carousel"></div>
+        </div>
+        
+        <div class="bottom-controls">
+            <div class="arrow-controls">
+                <button class="arrow left" aria-label="Anterior">&lt;</button>
+                <button class="arrow right" aria-label="Siguiente">&gt;</button>
+            </div>
+            
+            <button id="playPauseBtn" class="btn">Reproducir Música</button>
+            <button id="letterBtn" class="btn">Leer mi carta</button>
+        </div>
+    </div>
+    
+    <!-- Carta emergente -->
+    <div id="overlay" class="overlay hidden">
+        <div class="letter-popup">
+            <button id="closeLetterBtn" class="close-btn">&times;</button>
+            <div class="letter-content">
+                <h2>💌 Mi carta para ti 💌</h2>
+                <p>
+                    Madrecita,<br><br>
+                    Quería hacerte algo especial para demostrarte cuánto te quiero. 
+                    Eres la persona más increíble, y estoy muy agradecido por todo lo que haces. 
+                    Gracias por tu amor, tu apoyo y por ser la mejor amiga que podría pedir.
+                    Ya estoy contento y no me hace falta nada mas, Eres mi razón de alegría, Madre, y tu amor me basta para sentirme la persona más afortunada del mundo.
+                    Eres mi ejemplo a seguir y mi mejor alida gracias por todo ese esfuerzo que das por verme bien, algun dia te lo compensare.<br><br>
+                    Con todo mi amor,<br>
+                    Tu hijo Brayitan ❤️
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Música -->
+    <audio id="backgroundMusic" src="./MADRE, YOKY BARRIOS Y JUAN PABLO BARRAGÁN - Yoky Barrios.mp3" preload="auto"></audio>
+
+    <!-- Letra sincronizada -->
+    <div id="lyricsContainer" class="lyrics-container">
+        <pre id="lyrics"></pre>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
